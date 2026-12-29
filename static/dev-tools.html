@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Developer Tools - Scam Message Checker</title>
+  <meta name="description" content="A local demonstration of the checker rules using built-in synthetic examples.">
+  <link rel="stylesheet" href="/css/styles.css?v=15">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/">Scam Message Checker</a>
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav" hidden><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></button>
+      <button class="menu-backdrop" type="button" aria-label="Close menu" hidden></button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/check.html">Check a Message</a></li>
+          <li><a href="/learn.html">Learning Center</a></li>
+          <li><a href="/quiz.html">Quiz</a></li>
+          <li><a href="/safety.html">Safety Guide</a></li>
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/privacy.html">Privacy</a></li>
+          <li><a href="/help.html">Help</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <h1>Developer Tools</h1>
+    <p class="lead">A local demonstration of the checker rules. It is not a production admin dashboard.</p>
+
+    <div class="note danger">
+      <p><strong>Warning: this page has no login.</strong> Do not expose it as a public admin page. The server only answers these requests from the same computer that runs it, but a public version would need real authentication or this page removed.</p>
+    </div>
+
+    <div class="note">
+      <p>This page runs only the built-in, made-up examples through the same checker the Check page uses. It never shows, stores or counts messages that people paste into the checker, and it has no box for entering messages.</p>
+    </div>
+    <noscript><div class="note danger"><p>This page needs JavaScript. Please turn it on in your browser settings and reload.</p></div></noscript>
+
+    <div class="btn-row">
+      <button id="run-btn" class="btn" type="button">Run built-in examples</button>
+    </div>
+    <div id="output" aria-live="polite"></div>
+
+    <h2>How to change a rule</h2>
+    <p>Rules live in <code>app/checker.py</code>. Edit one, restart the server, and run the examples again. Then run the tests to make sure nothing else changed. The README explains how.</p>
+  </main>
+  <div id="live-status" class="sr-only" role="status" aria-live="polite"></div>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>Results are rough estimates, not guarantees. Messages you paste are checked in memory on this computer and are not saved or sent to outside services.</p>
+      <p>This app runs locally and does not read your SMS automatically. You copy and paste messages yourself.</p>
+    </div>
+  </footer>
+  <script src="/js/common.js?v=3" defer></script>
+  <script src="/js/dev-tools.js" defer></script>
+</body>
+</html>

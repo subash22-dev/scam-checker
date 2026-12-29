@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About - Scam Message Checker</title>
+  <meta name="description" content="Learn what the Scam Message Checker does, how it works, and what its results mean.">
+  <link rel="stylesheet" href="/css/styles.css?v=15">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/">Scam Message Checker</a>
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav" hidden><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></button>
+      <button class="menu-backdrop" type="button" aria-label="Close menu" hidden></button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/check.html">Check a Message</a></li>
+          <li><a href="/learn.html">Learning Center</a></li>
+          <li><a href="/quiz.html">Quiz</a></li>
+          <li><a href="/safety.html">Safety Guide</a></li>
+          <li><a href="/about.html" aria-current="page">About</a></li>
+          <li><a href="/privacy.html">Privacy</a></li>
+          <li><a href="/help.html">Help</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <h1>About the checker</h1>
+    <p class="lead">This app helps you think twice about suspicious text messages. It is a learning tool, not a security guarantee.</p>
+
+    <h2>How the checker works</h2>
+    <p>The checker is a set of plain rules written in Python. It looks for patterns that often appear in scam messages:</p>
+    <ul>
+      <li>Requests for passwords, one-time codes, payments or personal details.</li>
+      <li>Urgency, deadlines and threats.</li>
+      <li>Unexpected prizes, refunds, deliveries or account problems.</li>
+      <li>Links, shortened links and unusual-looking web addresses (read as text only).</li>
+      <li>Sales and bulk-message language.</li>
+    </ul>
+    <p>Each pattern adds points. Patterns that appear together, such as a request for a code plus a threat, add more. One keyword or one link alone does not make a message "likely phishing". There is no artificial intelligence and no outside service involved.</p>
+
+    <h2>What it cannot do</h2>
+    <ul>
+      <li>It cannot tell who really sent a message, and it does not check phone numbers or sender names.</li>
+      <li>It never opens, visits or contacts a link, so it cannot tell you what a link leads to.</li>
+      <li>It cannot promise a message is safe. Genuine messages sometimes have warning signs, and new scams may not match any rule.</li>
+      <li>It works best on English text and can be fooled by unusual spelling or symbols.</li>
+    </ul>
+    <p>The risk score from 0 to 100 is a rough count of warning signs, not a probability.</p>
+
+    <div class="btn-row">
+      <a class="btn" href="/check.html">Check a message</a>
+      <a class="btn btn-secondary" href="/privacy.html">Read the privacy details</a>
+    </div>
+    <p class="muted" style="margin-top: 2rem; font-size: 0.9rem;">© 2026 Subash. All rights reserved.</p>
+  </main>
+  <div id="live-status" class="sr-only" role="status" aria-live="polite"></div>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>Results are rough estimates, not guarantees. Messages you paste are checked in memory on this computer and are not saved or sent to outside services.</p>
+      <p>This app runs locally and does not read your SMS automatically. You copy and paste messages yourself.</p>
+    </div>
+  </footer>
+  <script src="/js/common.js?v=3" defer></script>
+</body>
+</html>

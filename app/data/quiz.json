@@ -1,0 +1,60 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "message": "PostGo: We could not deliver your parcel. Pay a 1.99 redelivery fee within 24 hours: http://postgo-redelivery.example/pay",
+      "answer": "scam",
+      "explanation": "This is a classic delivery scam. A small fee, a deadline and a look-alike link all push you to enter card details on a fake page.",
+      "clues": ["Unexpected fee", "24-hour deadline", "Hyphenated look-alike link"]
+    },
+    {
+      "id": "q2",
+      "message": "Your Example Bank one-time code is 704512. It expires in 10 minutes. Do not share this code with anyone.",
+      "answer": "genuine",
+      "explanation": "This looks like a normal code message: it gives a code, says not to share it and asks for nothing. If you did not just try to log in, though, someone else may be using your details, so change your password. Never read the code to anyone.",
+      "clues": ["No link", "No request to reply", "Warns you not to share"]
+    },
+    {
+      "id": "q3",
+      "message": "Dear customer, your account will be blocked today. Update your KYC at http://example-kyc-update.example/login to avoid closure.",
+      "answer": "scam",
+      "explanation": "A generic greeting, a threat, a same-day deadline and a link to 'update' details are the standard pattern of a fake bank alert.",
+      "clues": ["Generic greeting", "Threat of blocking", "Link to enter details"]
+    },
+    {
+      "id": "q4",
+      "message": "Congratulations! You won a lucky draw prize of 50,000. Claim now by paying a processing fee of 500.",
+      "answer": "scam",
+      "explanation": "You cannot win a draw you did not enter, and real prizes never require you to pay first. The 'fee' is the scam.",
+      "clues": ["Unexpected prize", "Pay to receive money"]
+    },
+    {
+      "id": "q5",
+      "message": "Reminder: your appointment at Example Clinic is tomorrow at 10:30 AM. Reply YES to confirm or call the clinic to reschedule.",
+      "answer": "genuine",
+      "explanation": "This is a routine reminder: no link, no pressure, no request for payment or secrets. If you do not have an appointment, ignore it or call the clinic using a number you already have.",
+      "clues": ["Expected appointment", "No link", "No request for sensitive details"]
+    },
+    {
+      "id": "q6",
+      "message": "Hi, it's me. I lost my phone, this is my new number. Can you transfer 15,000 to this account urgently? I'll explain later.",
+      "answer": "scam",
+      "explanation": "This 'new number' message imitates someone you know and asks for urgent money. Call the person on the number you already have before doing anything.",
+      "clues": ["Unknown number claiming to be familiar", "Money request", "Urgent, 'explain later'"]
+    },
+    {
+      "id": "q7",
+      "message": "Tax office: you are owed a refund of 8,240. Claim it today at http://tax-refund-claim.example by entering your card details.",
+      "answer": "scam",
+      "explanation": "Refunds are not claimed by entering card details from a text. Official agencies pay refunds through channels you already use. The link and deadline are warning signs.",
+      "clues": ["Unexpected refund", "Card details requested", "Look-alike link"]
+    },
+    {
+      "id": "q8",
+      "message": "Example Bank: did you spend 4,500 at Example Store? Reply YES or NO. We will never ask for your PIN or password. To talk to us, call the number on the back of your card.",
+      "answer": "genuine",
+      "explanation": "This looks like a normal fraud-check text: it asks a yes/no question, asks for no secrets and sends you to the number on your card. A scammer could copy such wording, so if anything feels off, call the card number yourself.",
+      "clues": ["No link", "Never asks for PIN", "Points you to the number on your card"]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Learning Center - Scam Message Checker</title>
+  <meta name="description" content="Short lessons on recognizing suspicious links, urgency, impersonation, delivery scams, bank scams and more.">
+  <link rel="stylesheet" href="/css/styles.css?v=15">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/">Scam Message Checker</a>
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav" hidden><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></button>
+      <button class="menu-backdrop" type="button" aria-label="Close menu" hidden></button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/check.html">Check a Message</a></li>
+          <li><a href="/learn.html" aria-current="page">Learning Center</a></li>
+          <li><a href="/quiz.html">Quiz</a></li>
+          <li><a href="/safety.html">Safety Guide</a></li>
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/privacy.html">Privacy</a></li>
+          <li><a href="/help.html">Help</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <h1>Learning Center</h1>
+    <p class="lead">Short lessons on the tricks behind most scam messages. Each one has a made-up example and practical tips.</p>
+    <noscript><div class="note danger"><p>This page needs JavaScript. Please turn it on in your browser settings and reload.</p></div></noscript>
+
+    <label class="field-label" for="search">Search lessons</label>
+    <input id="search" class="search-input" type="search" placeholder="For example: parcel, bank, code" autocomplete="off">
+    <div id="topic-chips" class="example-list" role="group" aria-label="Filter by topic"></div>
+    <p id="result-count" class="muted"></p>
+
+    <div id="lesson-grid" class="lesson-grid"></div>
+    <div id="empty" class="note hidden"><p>No lessons match that search. Clear the search box or choose All topics.</p></div>
+
+    <div class="note">
+      <p>Ready to practice? Try the <a href="/quiz.html">quiz</a>. Already acted on a suspicious message? Open the <a href="/safety.html">Safety Guide</a>.</p>
+    </div>
+  </main>
+  <div id="live-status" class="sr-only" role="status" aria-live="polite"></div>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>Results are rough estimates, not guarantees. Messages you paste are checked in memory on this computer and are not saved or sent to outside services.</p>
+      <p>This app runs locally and does not read your SMS automatically. You copy and paste messages yourself.</p>
+    </div>
+  </footer>
+  <script src="/js/common.js?v=3" defer></script>
+  <script src="/js/learn.js" defer></script>
+</body>
+</html>

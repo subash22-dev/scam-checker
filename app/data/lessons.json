@@ -1,0 +1,211 @@
+{
+  "topics": [
+    {"id": "links", "label": "Links"},
+    {"id": "pressure", "label": "Pressure and threats"},
+    {"id": "impersonation", "label": "Impersonation"},
+    {"id": "delivery", "label": "Deliveries"},
+    {"id": "banking", "label": "Bank and accounts"},
+    {"id": "prizes", "label": "Prizes and refunds"},
+    {"id": "sensitive", "label": "Passwords, codes and payments"}
+  ],
+  "lessons": [
+    {
+      "id": "suspicious-links",
+      "title": "Suspicious links",
+      "summary": "How to look at a link without tapping it, and why look-alike addresses work.",
+      "tags": ["links"],
+      "sections": [
+        {"heading": "Why links are the main risk", "paragraphs": [
+          "Most text-message scams want you to tap a link. The link leads to a page that looks like a real bank, courier or government site and asks you to type something in, or it quietly tries to install an app.",
+          "A link by itself is not proof of a scam, because many genuine messages include one. What matters is whether you expected the message and what the page asks you to do."]},
+        {"heading": "What to look at", "paragraphs": [
+          "The part that matters is the main domain, the words just before the first single slash. In secure-bank.example.com/login the real site is example.com, and 'secure-bank' is only a prefix someone chose. A long string of hyphens, extra words like 'verify' or 'delivery', or a bare number address such as 203.0.113.45 should make you stop.",
+          "Shortened links, such as ones that begin with bit.ly or tinyurl.com, hide the real destination. A genuine company will rarely send an unexpected shortened link about your money or account."]},
+        {"heading": "A safer habit", "paragraphs": [
+          "Do not tap. Open the company's official app, or type its address into your browser yourself, and look for the same notice there. If the notice is real, it will be there too."]}
+      ],
+      "example": {
+        "message": "Your account has a new sign-in. If this was not you, secure it now: http://secure-login-check.example/verify",
+        "flags": [
+          {"phrase": "secure-login-check.example", "why": "Hyphens and words like 'secure' and 'login' are a common way to imitate a real site."},
+          {"phrase": "If this was not you", "why": "It scares you into tapping before you think."}
+        ]
+      },
+      "tips": [
+        "Do not tap links you did not expect, even if the message looks official.",
+        "Type the website yourself or use the official app.",
+        "On a computer, hover over a link to see its destination before clicking.",
+        "Be extra careful with shortened links and bare number addresses."]
+    },
+    {
+      "id": "urgency-and-threats",
+      "title": "Urgency and threats",
+      "summary": "Why scammers rush you, and the questions that slow things down.",
+      "tags": ["pressure"],
+      "sections": [
+        {"heading": "Pressure is the point", "paragraphs": [
+          "When you are rushed or frightened, you check less. Scam messages therefore set short deadlines ('within 24 hours'), threaten consequences ('your account will be closed') or even claim legal trouble.",
+          "Genuine organizations do send deadlines, so urgency alone is not proof. It becomes a warning when it comes with a request for money, a code or a login."]},
+        {"heading": "Common pressure lines", "paragraphs": [
+          "Watch for: 'final notice', 'act immediately', 'your account will be suspended', 'you will be fined', and claims that police or tax officials will contact you.",
+          "Real authorities do not collect fines or settle cases by text message, and they do not ask you to pay with gift cards or cryptocurrency."]},
+        {"heading": "Slow it down", "paragraphs": [
+          "Wait ten minutes. Ask yourself: did I expect this? Who benefits if I act right now? Then contact the organization through details you find independently."]}
+      ],
+      "example": {
+        "message": "FINAL NOTICE: Your mobile service will be disconnected today. Confirm your details immediately to avoid a penalty.",
+        "flags": [
+          {"phrase": "FINAL NOTICE", "why": "A dramatic label to create fear."},
+          {"phrase": "will be disconnected today", "why": "A threat with a short deadline."},
+          {"phrase": "Confirm your details immediately", "why": "Pushes you to hand over information fast."}
+        ]
+      },
+      "tips": [
+        "A deadline plus a request is a reason to pause, not to hurry.",
+        "Never pay a fine or fee because of a text alone.",
+        "Look up the real customer service number yourself.",
+        "Talk to someone you trust before acting. Scammers hate that."]
+    },
+    {
+      "id": "impersonation",
+      "title": "Impersonation",
+      "summary": "Scammers borrow the names of banks, couriers, officials and even your family.",
+      "tags": ["impersonation"],
+      "sections": [
+        {"heading": "Names are easy to fake", "paragraphs": [
+          "A text can say it is from your bank, the tax office, a courier or the 'security team' of a popular service. Anyone can type those words. Some scam texts even appear inside the same thread as genuine messages from a company, because senders can imitate sender names.",
+          "So the name in a message tells you very little. What you can check is whether you can confirm the request through a channel you chose."]},
+        {"heading": "The 'new number' trick", "paragraphs": [
+          "A common version pretends to be a relative or friend: 'Hi, I lost my phone, this is my new number.' After a little friendly chat, there is a request for urgent money.",
+          "Before sending anything, call the person on the number you already have, or ask a question only they could answer."]},
+        {"heading": "Authority and fear", "paragraphs": [
+          "Messages claiming to be police, customs or a government agency use fear and authority. Real agencies do not demand secrecy, instant payment or gift cards."]}
+      ],
+      "example": {
+        "message": "Hi mum, I dropped my phone in water, this is my new number. Can you pay a bill for me urgently? I'll pay you back tonight.",
+        "flags": [
+          {"phrase": "this is my new number", "why": "Asks you to trust an unknown number as a known person."},
+          {"phrase": "pay a bill for me urgently", "why": "Money request combined with urgency."}
+        ]
+      },
+      "tips": [
+        "Confirm through a channel you already trust, such as a saved number.",
+        "Treat money requests from 'new numbers' as suspicious by default.",
+        "Real organizations will not mind if you call them back using their official number."]
+    },
+    {
+      "id": "delivery-scams",
+      "title": "Delivery scams",
+      "summary": "Fake 'missed delivery' and 'customs fee' texts, and how to check a parcel safely.",
+      "tags": ["delivery", "links"],
+      "sections": [
+        {"heading": "The pattern", "paragraphs": [
+          "You get a text about a parcel you may or may not be expecting. It says delivery failed, the address is incomplete or a small fee is due. A link leads to a page that asks for card details, which are then misused.",
+          "Because many people are waiting for packages, these messages work well even if they are sent to everyone at random."]},
+        {"heading": "How to check", "paragraphs": [
+          "Ask: did I order something? Do I have a tracking number from the shop? Go to the courier's official app or website and enter the tracking number yourself.",
+          "Real couriers rarely ask for a payment through a link in an unexpected text. If a fee really is due, it will usually be shown in the official tracking page too."]},
+        {"heading": "If you paid", "paragraphs": [
+          "If you entered card details, contact your bank straight away to block the card. The Safety Guide explains what to do next."]}
+      ],
+      "example": {
+        "message": "Your parcel is on hold because of an unpaid delivery fee of 2.50. Pay within 12 hours: http://track-my-parcel-fee.example",
+        "flags": [
+          {"phrase": "unpaid delivery fee of 2.50", "why": "A tiny fee lowers your guard but collects your card details."},
+          {"phrase": "within 12 hours", "why": "A deadline to rush you."},
+          {"phrase": "track-my-parcel-fee.example", "why": "A look-alike address built from words and hyphens."}
+        ]
+      },
+      "tips": [
+        "Check the courier's official app using your own tracking number.",
+        "Do not pay delivery fees through links in unexpected texts.",
+        "If you did not order anything, you can ignore the message."]
+    },
+    {
+      "id": "bank-and-account-scams",
+      "title": "Bank and account scams",
+      "summary": "Fake fraud alerts, blocked cards and 'update your KYC' messages.",
+      "tags": ["banking", "pressure", "sensitive"],
+      "sections": [
+        {"heading": "How they work", "paragraphs": [
+          "The message says your account is blocked, a payment failed, or your identity papers need updating. It gives you a link or a number to fix it. The link opens a copy of a bank site; the number reaches a scammer who sounds helpful.",
+          "Some scammers then talk you into approving transfers, sharing codes or installing a remote-access app 'to secure your account'."]},
+        {"heading": "What real banks do", "paragraphs": [
+          "Banks do send alerts, often asking whether a payment was yours. They do not ask for your full PIN, password or a one-time code, and they do not ask you to move money to a 'safe account'.",
+          "If you are worried, call the number printed on your card or your bank's official website, which you type or find yourself."]},
+        {"heading": "Things that should never happen", "paragraphs": [
+          "Nobody from your bank needs your one-time code, your PIN, your card's security number or remote control of your phone."]}
+      ],
+      "example": {
+        "message": "Example Bank: your card has been blocked. Update your KYC now at http://example-bank-kyc.example or your account will be closed.",
+        "flags": [
+          {"phrase": "your card has been blocked", "why": "A scary claim with no details."},
+          {"phrase": "Update your KYC now", "why": "Asks you to hand over personal details through a link."},
+          {"phrase": "your account will be closed", "why": "A threat to make you rush."}
+        ]
+      },
+      "tips": [
+        "Use the number on the back of your card, not one from a message.",
+        "Never share a PIN, password or one-time code with anyone.",
+        "Never move money to a 'safe account' at someone's request.",
+        "Do not install remote-control apps because a caller asked you to."]
+    },
+    {
+      "id": "prizes-and-refunds",
+      "title": "Prizes and refunds",
+      "summary": "Why unexpected wins and refunds are bait, and what the 'small fee' is really for.",
+      "tags": ["prizes", "sensitive"],
+      "sections": [
+        {"heading": "Free money, with strings", "paragraphs": [
+          "Messages announce a lottery win, a free gift or a tax or service refund. To receive it you must tap a link, share bank details or pay a small 'processing fee'.",
+          "The fee or the bank details are the actual target. There is no prize."]},
+        {"heading": "Simple tests", "paragraphs": [
+          "Did I enter this contest? If not, I cannot have won it. Do I expect a refund? If a company really owes you money, it will show in your account on its official site or app.",
+          "A real refund is paid back to the way you paid. It never requires you to pay first."]},
+        {"heading": "Special care", "paragraphs": [
+          "Be extra careful with messages that ask you to keep a win secret, or that rush you to claim it. Those are manipulation tactics."]}
+      ],
+      "example": {
+        "message": "You have been selected for a 25,000 reward. Pay a small processing fee and send your bank account number to claim it today.",
+        "flags": [
+          {"phrase": "You have been selected", "why": "You cannot be selected for something you never entered."},
+          {"phrase": "Pay a small processing fee", "why": "Real prizes do not require you to pay first."},
+          {"phrase": "send your bank account number", "why": "The real goal is your financial details."}
+        ]
+      },
+      "tips": [
+        "If you did not enter, you did not win.",
+        "Never pay to receive money.",
+        "Check any refund by logging in to the company's official app or site yourself."]
+    },
+    {
+      "id": "sensitive-requests",
+      "title": "Requests for passwords, codes, payments and personal details",
+      "summary": "The four things no genuine message should ask you to hand over.",
+      "tags": ["sensitive", "banking"],
+      "sections": [
+        {"heading": "The four hand-overs", "paragraphs": [
+          "Passwords and PINs: you type these only on the official app or site you opened yourself, and never tell them to a caller or reply with them.",
+          "Verification codes: these approve a login or payment. If someone asks you to read one back, they are trying to do exactly that as you.",
+          "Payments: be wary of fees, gift cards, crypto or transfers requested through a text or call you did not start.",
+          "Personal information: ID numbers, date of birth and bank or card details can be used to impersonate you."]},
+        {"heading": "Genuine code messages", "paragraphs": [
+          "A normal one-time code text just gives you the code and says not to share it. That is fine. It is a warning sign only if someone then asks you for it."]},
+        {"heading": "If someone asks", "paragraphs": [
+          "Say no, end the conversation and contact the organization through a number or app you found independently. You are allowed to hang up on anyone."]}
+      ],
+      "example": {
+        "message": "Security team here. To stop a payment on your account, reply with the 6-digit code we just sent and your date of birth.",
+        "flags": [
+          {"phrase": "reply with the 6-digit code", "why": "The code would let the sender approve something as you."},
+          {"phrase": "your date of birth", "why": "Personal details help them take over accounts."},
+          {"phrase": "Security team here", "why": "A name that anyone can type."}
+        ]
+      },
+      "tips": [
+        "No genuine company needs you to read a code back to them.",
+        "Only enter passwords on sites or apps you opened yourself.",
+        "Do not give out ID, bank or card details because of a text."]
+    }
+  ]
+}

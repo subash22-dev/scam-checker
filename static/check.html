@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Check a Message - Scam Message Checker</title>
+  <meta name="description" content="Paste a suspicious text message and get an explained, cautious assessment.">
+  <link rel="stylesheet" href="/css/styles.css?v=16">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/">Scam Message Checker</a>
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav" hidden><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></button>
+      <button class="menu-backdrop" type="button" aria-label="Close menu" hidden></button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/check.html" aria-current="page">Check a Message</a></li>
+          <li><a href="/learn.html">Learning Center</a></li>
+          <li><a href="/quiz.html">Quiz</a></li>
+          <li><a href="/safety.html">Safety Guide</a></li>
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/privacy.html">Privacy</a></li>
+          <li><a href="/help.html">Help</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <h1>Check a message</h1>
+    <noscript><div class="note danger"><p>This page needs JavaScript. Please turn it on in your browser settings and reload.</p></div></noscript>
+
+    <div class="note" id="privacy-note">
+      <p>Checked on this computer. Not saved or sent elsewhere. <a href="/privacy.html">Privacy details</a></p>
+    </div>
+
+    <label class="field-label" for="message">Paste the message here</label>
+    <p id="message-help" class="muted">Replace any password or verification code with XXXX before pasting.</p>
+    <textarea id="message" data-max="2000" rows="8" spellcheck="false" autocomplete="off" autocapitalize="off" autocorrect="off" aria-describedby="message-help count-text"></textarea>
+    <div id="counter" class="counter"><span id="count-text">0 of 2000 characters</span></div>
+
+    <div id="error-box" class="note danger hidden" role="alert"></div>
+
+    <div class="btn-row">
+      <button id="check-btn" class="btn" type="button">Check message</button>
+      <button id="clear-btn" class="btn btn-secondary" type="button">Clear</button>
+    </div>
+
+    <section class="example-picker" aria-label="Safe examples">
+      <button id="example-toggle" class="btn btn-secondary" type="button" aria-expanded="false" aria-controls="example-panel">Try a safe example</button>
+      <div id="example-panel" class="example-panel" hidden>
+        <p id="example-note" class="muted">Choose a made-up message to load it into the checker.</p>
+        <ul id="example-list" class="example-list"></ul>
+      </div>
+    </section>
+
+    <div id="loading-box" class="status hidden" role="status">
+      <span class="spinner" aria-hidden="true"></span><span>Checking your message...</span>
+    </div>
+
+    <section id="result" class="result hidden" aria-label="Check result"></section>
+  </main>
+  <div id="live-status" class="sr-only" role="status" aria-live="polite"></div>
+  <script src="/js/common.js?v=3" defer></script>
+  <script src="/js/check.js?v=9" defer></script>
+</body>
+</html>
